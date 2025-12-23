@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: chat-backend-http
+    env: docker
+    plan: free
+    dockerfilePath: backend_deploy/Dockerfile
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: JAVA_MAIN
+        value: DAY6.WhatsAppHTTPServer
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB
+        value: whatsapp_db
+  - type: web
+    name: chat-backend-ws
+    env: docker
+    plan: free
+    dockerfilePath: backend_deploy/Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: JAVA_MAIN
+        value: DAY6.WebSocketServer
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB
+        value: whatsapp_db

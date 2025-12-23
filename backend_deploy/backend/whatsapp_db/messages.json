@@ -1,0 +1,12 @@
+{
+  "CHAT_048bc2bd": [
+    {"senderPhone": "9994781357", "fullTimestamp": "2025-12-16T15:19:54.448893300", "senderName": "Charlie", "chatId": "CHAT_048bc2bd", "messageType": "TEXT", "isRead": "false", "messageId": "MSG_65a27d69", "content": "Hello Chandra!", "timestamp": "15:19"}
+  ],
+  "CHAT_2c869ccf": [
+    {"senderPhone": "824785125", "fullTimestamp": "2025-12-16T15:19:54.445871800", "senderName": "Anbu", "chatId": "CHAT_2c869ccf", "messageType": "TEXT", "isRead": "false", "messageId": "MSG_3296d802", "content": "Hey Chandra! How are you?", "timestamp": "15:19"},
+    {"senderPhone": "9845631270", "fullTimestamp": "2025-12-16T15:19:54.447870300", "senderName": "Chandramuhilan", "chatId": "CHAT_2c869ccf", "messageType": "TEXT", "isRead": "false", "messageId": "MSG_bbee313f", "content": "I'm doing great! Working on this chat app.", "timestamp": "15:19"}
+  ],
+  "CHAT_d2312322": [
+    {"senderPhone": "824785125", "fullTimestamp": "2025-12-16T15:19:54.449981200", "senderName": "Anbu", "chatId": "CHAT_d2312322", "messageType": "TEXT", "isRead": "false", "messageId": "MSG_420c2b04", "content": "Hi Charlie! How's it going?", "timestamp": "15:19"}
+  ]
+}
